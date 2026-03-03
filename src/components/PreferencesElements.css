@@ -1,0 +1,119 @@
+/* PreferencesElements.css */
+.preferences-layout {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Adjust the number of columns as necessary */
+  gap: 2rem; /* Increased gap between columns and rows */
+  padding: 2rem; /* Increased padding around the entire layout */
+  justify-items: center;
+}
+
+.section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem; /* Increased padding inside each section */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%; /* This will stretch the section to fill the grid column */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.section-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 2.5rem; /* Increased gap between items */
+  padding: 1rem;
+}
+
+.button-with-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  border: 2px solid transparent; /* Default no border */
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.button-with-icon:hover,
+.button-with-icon:focus-within {
+  transform: translateY(-5px); /* Lift effect on hover or focus */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.button-with-icon.selected {
+  border-color: #007bff; /* Highlight color for selected item */
+  background-color: #f0f8ff; /* Light background for selected item */
+}
+
+.icon-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.icon-button:hover,
+.icon-button:focus {
+  transform: scale(1.1);
+}
+
+.icon-image {
+  width: 50px;
+  height: 50px;
+}
+
+.icon-label {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #666;
+}
+
+.start-button {
+  grid-column: 1 / -1; /* Stretch across all columns */
+  padding: 0.5rem 2rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #e53e3e;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 2rem; /* Add some space before the button */
+}
+
+.start-button:hover {
+  background-color: #c53030;
+}
+
+@media (max-width: 768px) {
+  .preferences-layout {
+    grid-template-columns: 1fr 1fr; /* For smaller screens, use fewer columns */
+    gap: 1.5rem; /* Adjust gap for smaller screens */
+  }
+
+  .button-with-icon {
+    flex: 1 0 45%; /* Adjust button size for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .preferences-layout {
+    grid-template-columns: 1fr; /* On very small screens, stack the sections */
+    gap: 1rem; /* Adjust gap for very small screens */
+  }
+
+  .button-with-icon {
+    flex: 1 0 90%; /* Allow buttons to take more space */
+  }
+}

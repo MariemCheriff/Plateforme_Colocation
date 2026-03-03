@@ -1,0 +1,9 @@
+[build]
+  command = "pnpm build"
+  publish = "dist"
+
+# Ensures client-side routing works (SPA fallback to index.html)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

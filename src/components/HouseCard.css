@@ -1,0 +1,324 @@
+
+.picture,
+.picture-icon {
+  overflow: hidden;
+  max-width: 100%;
+}
+.picture-icon {
+  height: 257px;
+  width: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: -240px;
+  right: 0;
+  left: 0;
+  border-radius: 12px;
+  object-fit: cover;
+  z-index: 1;
+}
+.picture {
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+  border-radius: 20px 20px 14.09px 14.09px;
+  background-color: #fff;
+  box-shadow: 0-6px 4px rgba(0, 0, 0, 0.25);
+  z-index: 2;
+}
+.listing-container {
+  width: 400px;
+  margin: 0;
+  position: absolute;
+  top: 310px;
+  left: 0.5px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.swipelement-icon {
+  height: 12px;
+  width: 40px;
+  position: relative;
+  z-index: 2;
+}
+.listing-details {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 20px 0 26px;
+}
+.location-marker-icon {
+  width: 16.4px;
+  height: 20.5px;
+  position: relative;
+  flex-shrink: 0;
+}
+.location-icon-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 4px 0 0;
+}
+.title4 {
+  position: relative;
+  line-height: 27px;
+  display: inline-block;
+  min-width: 59px;
+  flex-shrink: 0;
+}
+.adress1 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16.6px;
+}
+.item-labels-icon {
+  width: 21.3px;
+  height: 17.9px;
+  position: relative;
+  flex-shrink: 0;
+}
+.item-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 6px 0 0;
+}
+.title5 {
+  position: relative;
+  line-height: 30px;
+  display: inline-block;
+  min-width: 35px;
+  flex-shrink: 0;
+}
+.loyer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14.7px;
+}
+.vector-icon6 {
+  width: 16.3px;
+  height: 23.3px;
+  position: relative;
+  flex-shrink: 0;
+}
+.vector-wrapper1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 3px 0 0;
+}
+.subtitle {
+  position: relative;
+  line-height: 30px;
+  display: inline-block;
+  min-width: 98px;
+  flex-shrink: 0;
+}
+.cautionnement {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16.7px;
+}
+.vector-icon7 {
+  width: 20px;
+  height: 14px;
+  position: relative;
+}
+.vector-wrapper2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 8px 0 0;
+}
+.subtitle1 {
+  position: relative;
+  line-height: 30px;
+}
+.roomnumbers {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+}
+.currentcolocs-icon {
+  width: 23.6px;
+  height: 16.5px;
+  position: relative;
+}
+.currentcolocs-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 4px 0 0;
+}
+.subtitle2 {
+  position: relative;
+  line-height: 30px;
+  display: inline-block;
+  min-width: 115px;
+}
+.currentcolocs {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12.4px;
+}
+.clock-icon {
+  width: 24px;
+  height: 24px;
+  position: relative;
+}
+.clock-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 2px 0 0;
+}
+.subtitle3 {
+  position: relative;
+  line-height: 30px;
+  display: inline-block;
+  min-width: 76px;
+}
+.dispo {
+  flex-direction: row;
+  gap: 12px;
+}
+.details-container,
+.dispo,
+.listing-summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.listing-summary {
+  flex-direction: column;
+  gap: 9px;
+}
+.details-container {
+  flex-direction: row;
+  padding: 0 2px;
+}
+.title6 {
+  position: relative;
+  letter-spacing: 0.47px;
+  line-height: 26px;
+  text-transform: uppercase;
+  display: inline-block;
+  min-width: 105px;
+}
+.description1 {
+  align-self: stretch;
+  position: relative;
+  font-size: 12px;
+  line-height: 26.21px;
+  color: #000;
+}
+.listing-description {
+  align-items: flex-start;
+  gap: 22px;
+  font-size: 15px;
+  color: rgba(0, 0, 0, 0.8);
+}
+.component,
+.listing-description,
+.listing-information {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.component {
+  align-items: flex-start;
+  gap: 33px;
+  z-index: 3;
+}
+.listing-information {
+  align-items: flex-end;
+  gap: 58px;
+}
+.goback-icon1 {
+  width: 13px;
+  height: 22px;
+  position: absolute;
+  margin: 0 !important;
+  top: 32px;
+  left: 24.5px;
+  z-index: 2;
+}
+.swipecomponent1,
+.swiper-viewport {
+  display: flex;
+  align-items: flex-end;
+  max-width: 100%;
+}
+.frame12 {
+
+  margin: 0 auto;
+  
+  
+  border-radius: 12px;
+  background-color: #fff;
+}
+.swiper-viewport {
+  margin-left: -0.5px;
+  flex: 1;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 102px 23.5px;
+  box-sizing: border-box;
+  position: relative;
+  min-height: 748px;
+  flex-shrink: 0;
+}
+.swipecomponent1 {
+  margin: 0 auto;
+  left: -0.5px;
+  position: relative;
+  height: 680px;
+  width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  justify-content: center;
+  z-index: 1;
+  text-align: left;
+  border-radius: 12px;
+  font-size: 12px;
+  background-color: whitesmoke;
+  color: #000;
+  font-family: Poppins;
+}
+@media screen and (max-width: 700px) {
+  .swiper-viewport {
+    padding-top: 66px;
+    padding-bottom: 66px;
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 450px) {
+  .component {
+    gap: 16px;
+  }
+  .listing-information {
+    gap: 29px;
+  }
+}

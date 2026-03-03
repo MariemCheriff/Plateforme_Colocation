@@ -1,0 +1,112 @@
+.avatar-icon {
+  width: 60px; /* Fixed width */
+  height: 60px; /* Fixed height */
+  border-radius: 50%; /* Makes the image round */
+  object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+.tu-as-un {
+  position: relative;
+  line-height: 25.6px;
+  display: inline-block;
+  max-height: 25.600000381469727px;
+}
+.divflex1,
+.jours,
+.tu-as-un {
+  color:black;
+  flex-shrink: 0;
+  debug_commit: f6aba90;
+}
+.jours {
+  position: relative;
+  font-size: 12px;
+  line-height: 20px;
+  text-transform: uppercase;
+  display: inline-block;
+  color: #4d4d4d;
+  min-width: 57px;
+  max-height: 25.600000381469727px;
+}
+.profile-and-info {
+  display: flex;
+  align-items: center; /* Aligns items vertically in the center */
+  justify-content: flex-start; /* Aligns items to the start of the flex container */
+  width:100%; /* Takes full width of the parent to distribute space */
+  gap: 10px; /* Adds space between the image and the divflex1 */
+}
+
+.divflex1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-grow: 1; /* Allows it to take up any remaining space */
+}
+.aucune-action-disponible {
+  
+  position: relative;
+  font-size: 12.8px;
+  line-height: 26px;
+  display: inline-block;
+  color: #909090;
+  max-width: 874.4000244140625px;
+  flex-shrink: 0;
+  debug_commit: f6aba90;
+}
+.divflex-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.divbox-content,
+.divbox-content-inner {
+  display: flex;
+  box-sizing: border-box;
+  width: 500px;
+}
+.divbox-content-inner:hover {
+  background-color:#e6e5e5;
+  transition: 0.2s;
+}
+
+.divbox-content-inner {
+  display: flex;
+  flex-direction: row; /* Stacks children vertically */
+  align-items: stretch;
+  max-width: 100%;
+  padding: 10px; /* Adds padding around the content */
+  border-bottom: 1px solid #ccc; /* Adds border for visibility */
+  border-radius: 8px; /* Rounds the corners */
+  margin-bottom: 0px; /* Adds bottom margin between items */
+}
+.divbox-content {
+  align-self: stretch;
+  border-radius: 20px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 20px 16px;
+  gap: 14px;
+  text-align: left;
+  font-size: 16px;
+  color: #000;
+  font-family: Poppins;
+}
+@media screen and (max-width: 1200px) {
+  .divbox-content-inner {
+    min-width: 100%;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .aucune-action-disponible {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 750px) {
+  .divflex1 {
+    flex-wrap: wrap;
+  }
+}

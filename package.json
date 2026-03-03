@@ -1,0 +1,48 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.9",
+    "express": "^4.19.2",
+    "framer-motion": "^12.23.12",
+    "lenis": "^1.3.8",
+    "lodash": "^4.17.21",
+    "mongoose": "^8.2.3",
+    "multer": "^1.4.5-lts.1",
+    "nouislider": "^15.7.1",
+    "prop-types": "^15.8.1",
+    "react": "^19.1.1",
+    "react-chat-engine": "^1.11.28",
+    "react-cookie": "^7.1.4",
+    "react-datepicker": "^6.8.0",
+    "react-deck-swiper": "^1.0.9",
+    "react-dom": "^19.1.1",
+    "react-icons": "^5.1.0",
+    "react-phone-input-2": "^2.15.1",
+    "react-router-dom": "^6.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.1",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.6",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.2.0"
+  }
+}

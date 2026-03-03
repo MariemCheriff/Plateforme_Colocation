@@ -1,0 +1,329 @@
+.logooo-removebg-preview-6-icon2 {
+  height: 69px;
+  width: 79px;
+  position: relative;
+  object-fit: cover;
+}
+.profile-icon {
+  position: relative;
+  cursor: pointer; /* Ensures the Menu can be absolutely positioned relative to this container */
+}
+
+/* Assuming Menu component needs to pop over other content */
+
+.logooo-removebg-preview-7-icon2 {
+  align-self: stretch;
+  height: 20px;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.logooo-removebg-preview-7-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 0 20px;
+}
+
+.logo-container,
+.logo1 {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.logo1 {
+  width: 191px;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.logo-container {
+  width: 264.4px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.uilhome-alt-icon2 {
+  height: 34px;
+  width: 36px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-height: 34px;
+}
+
+.user-group-icon2 {
+  margin-left: -0.2000000000007276px;
+  height: 38.3px;
+  width: 38.3px;
+  position: relative;
+  mix-blend-mode: normal;
+  flex-shrink: 0;
+}
+
+.frame-child22 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 50%;
+  background-color: #ff1414;
+}
+
+.b2 {
+  position: absolute;
+  height: 50%;
+  width: 25%;
+  top: 25%;
+  left: 37.5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.group-div {
+  height: 20px;
+  width: 20px;
+  position: relative;
+  display: none;
+}
+
+.mdideal-outline2 {
+  height: 34px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0.2px 0 0;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.uilmessage-icon2 {
+  height: 100%;
+  width: 47.4px;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.home-icon,
+.items2 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  cursor: pointer;
+}
+
+.home-icon {
+  flex: 1;
+  padding: 6.7px 0;
+  position: relative;
+  gap: 100px;
+}
+
+.items2 {
+  align-self: stretch;
+}
+
+.line-icon1 {
+  height: 5px;
+  width: 87px;
+  position: relative;
+}
+
+.line-wrapper {
+  width: 305px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.items-parent,
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.items-parent {
+  align-self: stretch;
+  gap: 26.6px;
+}
+
+.profile-container {
+  height: 69px;
+  width: 317.4px;
+  padding: 11px 0 0;
+  box-sizing: border-box;
+}
+
+.profile-image-container {
+  width: 16px;
+  height: 16px;
+  position: relative;
+}
+
+.profile-image-container-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 3px 0 0;
+}
+
+.ajouter-chambre2 {
+  flex: 1;
+  position: relative;
+  font-size: 14px;
+  line-height: 23px;
+  font-weight: 600;
+  font-family: Poppins;
+  color: #fff;
+  text-align: center;
+  display: inline-block;
+  min-width: 124px;
+}
+
+.button-frame,
+.button10 {
+  display: flex;
+  align-items: flex-start;
+}
+
+.button10 {
+  cursor: pointer;
+  border: 0;
+  padding: 12px 10.8px 11.4px 13px;
+  background-color: #d00;
+  align-self: stretch;
+  border-radius: 12px;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.button-frame {
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 3.6px;
+}
+
+.profile-icon1 {
+  height: 54px;
+  width: 54px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.frame-parent64 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 35.2px;
+}
+
+.navbar-inner2,
+.navbar2 {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 4px 0 0;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.navbar2 {
+  width: 100%;
+  margin: 0 !important;
+  position: absolute;
+  top: 0;
+  right: -1px;
+  background-color: #fff;
+  border-bottom: 0.8px solid #cfd4da;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 5px 35px 5px 30px;
+  gap: 0px;
+  z-index: 1;
+  text-align: center;
+  font-size: 12px;
+  color: #000;
+  font-family: Poppins;
+}
+
+.menu-toggle {
+  display: none; /* Ensure it's not visible on desktop */
+  position: absolute; /* Positioned relative to the nearest positioned ancestor */
+  right: 15px; /* Adjust as per your layout needs */
+  top: 10px; /* Adjust as per your layout needs */
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 24px;
+  z-index: 2;
+}
+
+@media screen and (max-width: 750px) {
+  .burger-menu,
+  .menu-toggle {
+    display: block; /* Show the menu toggle at 750px or less */
+  }
+
+  .navbar-inner2,
+  .profile-container {
+    display: none; /* Hide elements in the navigation that should not show in the burger menu */
+  }
+
+  .menu.show {
+    display: block; /* Show the menu when isMenuOpen is true */
+    position: absolute;
+    width: 100%;
+    top: 50px; /* Adjust based on the height of your navbar */
+    left: 0;
+    background-color: white; /* Match with the navbar background for consistency */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds shadow for better visibility */
+    z-index: 1;
+  }
+
+  .menu a {
+    padding: 10px 20px;
+    display: block; /* Ensure links are block to occupy full width for easier touch */
+    border-bottom: 1px solid #ccc; /* Adds a subtle separator between menu items */
+  }
+}
+
+/* Add transitions for smoother visibility toggle */
+.menu, .menu-toggle {
+  transition: all 0.3s ease;
+}
+
+/* Styles when menu is closed and open for toggling between burger and cross icon */
+.menu-toggle.open {
+  transform: rotate(45deg); /* Optional: if you want a rotate effect */
+}

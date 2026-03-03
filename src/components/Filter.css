@@ -1,0 +1,143 @@
+/* General styles for the sidebar container and all text within it */
+.sidebar-container {
+  background-color: #fff;
+  padding: 30px; /* Padding around the container */
+  font-family: 'Poppins', sans-serif;
+  color: #000; /* Default text color set to black */
+}
+
+/* Styles for the section titles */
+.filter-title {
+  color: #000; /* Black color for titles and labels */
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 40px; /* Space between title and input */
+}
+.label {
+  color: #000; /* Black color for titles and labels */
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 30px; /* Space between title and input */
+}
+
+/* Styles for dropdowns */
+.filter-dropdown, .select-input1 {
+  width: 100%; /* Ensures dropdowns take up full container width */
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background-color: #fff; /* Background color */
+  color: #000; /* Text color */
+  font-family: 'Poppins';
+}
+
+/* Styles for sliders */
+input[type="range"] {
+  -webkit-appearance: none; /* Override default appearance */
+  appearance: none;
+  width: 100%;
+  height: 5px; /* Slider thickness */
+  background: #ddd; /* Background color */
+  outline: none; /* Removes outline */
+  opacity: 0.7; /* Partial transparency */
+  -webkit-transition: .2s; /* Transition for effects */
+  transition: opacity .2s;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; /* Override default appearance */
+  appearance: none;
+  width: 20px; /* Handle width */
+  height: 20px; /* Handle height */
+  background: #DD0000; /* Orange color */
+  border-radius: 50%; /* Circular shape */
+  cursor: pointer; /* Cursor on hover */
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px; /* Handle width */
+  height: 20px; /* Handle height */
+  background: #DD0000; /* Orange color */
+  border-radius: 50%; /* Circular shape */
+  cursor: pointer; /* Cursor on hover */
+}
+
+/* Style for displaying the current slider value */
+.slider-value {
+  text-align: center;
+  margin-top: 5px;
+  font-size: 16px;
+  color: #000; /* Black color to make it visible */
+}
+
+
+/* Slider labels for min and max values */
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.filter-section {
+  margin-bottom: 30px; /* Adjust the space between each filter */
+}
+.select-wrapper1 {
+  margin-bottom: 30px; /* Adjust the space between each filter */
+
+}
+
+.select-wrapper1 label{ /* Adjust the space between each filter */
+  font-weight: bold;
+
+}
+
+
+
+/* Styles for filter and reset buttons */
+.filter-buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.filter-button, .reset-button {
+  padding: 10px 20px;
+  width: 150px; /* Standardized width */
+  height: 40px; /* Standardized height */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px; /* Adjust line height to vertically center the text */
+}
+
+.filter-button {
+  background-color: #DD0000; /* New color for the filter button */
+  color: white;
+}
+
+.reset-button {
+  background-color: black; /* Black background for the reset button */
+  color: white;
+}
+
+
+/* Responsive adjustments for smaller screens */
+@media screen and (max-width: 700px) {
+  .sidebar-container {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .filter-title, label {
+    font-size: 14px;
+  }
+
+  .filter-button, .reset-button {
+    padding: 8px 16px;
+  }
+}

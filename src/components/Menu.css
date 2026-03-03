@@ -1,0 +1,334 @@
+.profile-ewxodfpojpg-icon {
+  width: 51px;
+  height: 51px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+  max-width: 51px;
+}
+
+.divmr-3,
+.divmr-3margin {
+  display: flex;
+  align-items: flex-start;
+}
+
+.divmr-3 {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: #cfd4da;
+  height: 51px;
+  width: 51px;
+  border-radius: 9999px;
+  overflow: hidden;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.divmr-3margin {
+  flex-direction: row;
+  justify-content: flex-start;
+  padding: 0 12px 0 0;
+}
+
+.name2 {
+  position: relative;
+  line-height: 22.4px;
+  display: inline-block;
+  min-width: 111px;
+  max-width: 179.86000061035156px;
+  white-space: nowrap;
+}
+
+.spanbody-3,
+.spanbody-3margin {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 25px 0.7px 0;
+}
+
+.spanbody-3margin {
+  height: 18.4px;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  debug_commit: f6aba90;
+}
+
+.mail1 {
+  position: relative;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.spantext-sm {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 0 0.7px;
+  flex-shrink: 0;
+  debug_commit: f6aba90;
+  z-index: 1;
+  margin-top: -0.7px;
+  color: #6d7f93;
+}
+
+.divflex3 {
+  flex-direction: column;
+}
+
+.divflex-wrapper,
+.divflex2,
+.divflex3 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.divflex-wrapper {
+  flex-direction: column;
+  padding: 4.8px 0 0;
+}
+
+.divflex2 {
+  align-self: stretch;
+  flex-direction: row;
+}
+
+.frame-icon1 {
+  width: 20px;
+  height: 20px;
+  position: relative;
+}
+
+.svg4 {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.svgmargin {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 6px 0 0;
+}
+
+.textbtn {
+  margin-left: -0.5px;
+  position: relative;
+  font-size: 14px;
+  line-height: 23px;
+  display: inline-block;
+  font-family: Poppins;
+  color: #fff;
+  text-align: left;
+}
+
+.textbtn-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.divmt-8,
+.divmt-8margin,
+.link {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.link {
+  cursor: pointer;
+  border: 0;
+  padding: 7px 23px 8.4px 37.5px;
+  background-color: #d00;
+  flex: 1;
+  border-radius: 12px;
+  align-items: flex-end;
+}
+
+.divmt-8,
+.divmt-8margin {
+  align-items: flex-start;
+}
+
+.divmt-8 {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: #fff;
+  flex: 1;
+}
+
+.divmt-8margin {
+  align-self: stretch;
+  padding: 0px 0 0;
+}
+
+.frame-icon2 {
+  width: 20px;
+  height: 20px;
+  position: relative;
+}
+
+.svg5 {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.svgmargin-wrapper,
+.svgmargin1 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 10px 0 0;
+}
+
+.svgmargin-wrapper {
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 1.1px;
+}
+
+.txt {
+  position: relative;
+  font-size: 14px;
+  line-height: 23px;
+  font-family: Poppins;
+  color: #0c2b4a;
+  text-align: left;
+  display: inline-block;
+  min-width: 57px;
+}
+
+.link1 {
+  cursor: pointer;
+  border: 0;
+  padding: 1.2px 0 0.1px;
+  background-color: transparent;
+  align-self: stretch;
+  height: 22.4px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.frame-icon3 {
+  width: 20px;
+  height: 20px;
+  position: relative;
+}
+
+.svg6 {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.svgmargin-container,
+.svgmargin2 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 10px 0 0;
+}
+
+.svgmargin-container {
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 1.1px;
+}
+
+.txt1 {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  width: 91px;
+  position: relative;
+  font-size: 14px;
+  line-height: 23px;
+  font-family: Poppins;
+  color: #0c2b4a;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 91px;
+  z-index: 1;
+  margin-left: -2px;
+}
+
+.button9 {
+  cursor: pointer;
+  align-self: stretch;
+  height: 22.4px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 1.2px 0 0.1px;
+  box-sizing: border-box;
+}
+
+.divmt-6 {
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.divmt-6,
+.divmt-6margin,
+.menu {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.divmt-6margin {
+  align-self: stretch;
+  flex-direction: row;
+  padding: 24px 0 0;
+}
+
+.menu {
+  width: 284px;
+  position: absolute;
+  top:50px;
+  right: 30px;
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 3px 5px 3px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  flex-direction: column;
+  padding: 16px 14px 20px;
+  box-sizing: border-box;
+  min-width: 284px;
+  z-index: 1000;
+  text-align: left;
+  font-size: 14px;
+  color: #0c2b4a;
+  font-family: Poppins;
+}

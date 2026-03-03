@@ -1,0 +1,201 @@
+.label4 {
+  position: relative;
+  display: inline-block;
+  min-width: 63px;
+}
+.text-field {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  outline: 0;
+  background-color: transparent;
+  align-self: stretch;
+  height: 56px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  color: black;
+  min-width: 164px;
+}
+.label5,
+.text-field {
+  position: relative;
+}
+.input-components {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 9px;
+  min-width: 177px;
+}
+.label6 {
+  position: relative;
+  display: inline-block;
+  min-width: 38px;
+}
+.text-field1 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  outline: 0;
+  color: black;
+  background-color: transparent;
+  align-self: stretch;
+  height: 56px;
+  position: relative;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-width: 164px;
+}
+.email-input,
+.name-label {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.email-input {
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 177px;
+}
+.name-label {
+  align-self: stretch;
+  flex-direction: row;
+  gap: 27px;
+}
+.icons2,
+.image-4-icon {
+  position: relative;
+  flex-shrink: 0;
+}
+.image-4-icon {
+  height: 31.6px;
+  width: 36px;
+  object-fit: contain;
+  min-height: 32px;
+}
+.icons2 {
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+}
+.image-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 3.8px 8px 0 0;
+}
+.location-contact {
+  position: relative;
+  display: inline-block;
+  min-width: 40px;
+  white-space: nowrap;
+}
+.message-prompt,
+.name-input,
+.text-field2 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  color: black;
+}
+.message-prompt {
+  flex-direction: column;
+  padding: 2.3px 0 0;
+}
+.name-input,
+.text-field2 {
+  align-self: stretch;
+}
+.text-field2 {
+  border-radius: 10px;
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  overflow-x: auto;
+  flex-direction: row;
+  padding: 11px 24px 8px;
+  gap: 8px;
+  font-size: 18px;
+  color: #111;
+}
+.name-input {
+  flex-direction: column;
+  gap: 4px;
+}
+.span {
+  color: #d00;
+}
+.label7 {
+  position: relative;
+  display: inline-block;
+  min-width: 56px;
+}
+.text-field3 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  outline: 0;
+  background-color: transparent;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  min-width: 250px;
+  color: black;
+}
+.subject-input {
+  align-self: stretch;
+  height: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+}
+.label8 {
+  position: relative;
+  display: inline-block;
+  min-width: 72px;
+}
+.name-field,
+.phone-field,
+.text-field4 {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+}
+.text-field4 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  background-color: transparent;
+  outline: 0;
+  flex: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  color: black;
+  flex-direction: row;
+  justify-content: flex-end;
+  padding: 16px 24px;
+}
+.name-field,
+.phone-field {
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.phone-field {
+  height: 267px;
+  gap: 7px;
+}
+.name-field {
+  gap: 10px;
+  text-align: left;
+  font-size: 16px;
+  color: #666;
+  font-family: Poppins;
+}
+@media screen and (max-width: 800px) {
+  .name-label {
+    flex-wrap: wrap;
+  }
+}

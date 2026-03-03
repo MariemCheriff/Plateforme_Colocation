@@ -1,0 +1,154 @@
+.swipe-card {
+  position: relative;
+  width: 400px; /* Adjust width according to the image provided */
+  height: 680px; /* Adjust height according to the image provided */
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(0, 0, 0, 0.9);
+  
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5); /* Shadow for visibility on light backgrounds */
+}
+ 
+.nav-arrow {
+  cursor: pointer;
+  color: white; /* or any color that fits the design */
+  position: absolute;
+  top: 50%; /* Center vertically */
+  transform: translateY(-50%);
+}
+
+.nav-arrow.left {
+  left: 0; /* Positioned at the very left of the swipe card */
+}
+
+.nav-arrow.right {
+  right: 0; /* Positioned at the very right of the swipe card */
+}
+
+
+.profile-image {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 58%; /* Adjust based on your design */
+  background-size:cover ;
+  background-position: center;
+
+}
+
+.profile-image-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+   /* Semi-transparent background */
+  position: relative; /* Needed to position children absolutely */
+}
+
+.nav-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-button .home-icon,
+.nav-button .info-icon {
+  width: 24px; /* Icon size can be adjusted as needed */
+  height: 24px;
+}
+
+.nav-indicators {
+  display: flex;
+  gap: 8px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%); /* Center indicators */
+}
+
+.nav-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff; /* Unselected indicator color */
+}
+
+.nav-indicator.active {
+  background: #DD0000; /* Active indicator color */
+}
+
+.profile-info {
+  position: absolute;
+  top: 73%; /* Adjust based on your design */
+  left: 0;
+  right: 0;
+  padding: 0 20px 20px 20px;
+  color: white;
+
+}
+
+.profile-info-header {
+  display: flex;
+  align-items: center;
+  gap: 2px; /* Reduced gap to 2px between elements */
+  background-color: (0, 0, 0, 0.65);
+}
+
+.profile-name {
+  font-size: 1.5rem; /* Adjust font size as needed */
+  font-weight: bold;
+}
+
+.profile-age {
+  font-size: 1.5rem;
+}
+
+
+
+.profile-info-details {
+  display: flex;
+  flex-direction: row;
+  margin-top: 2px; /* Adjust spacing as needed */
+  background-color: (0, 0, 0, 0.65);
+  visibility: visible; /* Ensure it's not accidentally hidden */
+}
+
+.profile-location,
+.profile-designation {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: white;
+}
+
+.profile-location-text,
+.profile-designation-text {
+  font-size: 1rem; /* Adjust font size as needed */
+}
+
+.interaction-buttons {
+  display: flex;
+  justify-content: space-around;
+  position: absolute;
+  bottom: 20px; /* Distance from the bottom of the swipe-card */
+  width: 100%;
+  padding: 0 20px;
+}
+
+.action-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.action-button.reject {
+  color: #FF3B30; /* Red color for reject button */
+}
+
+.action-button.accept {
+  color: #34C759; /* Green color for accept button */
+}

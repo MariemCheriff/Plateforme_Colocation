@@ -1,0 +1,57 @@
+/* Sidebar container */
+.sidebar {
+  position: fixed;
+  width: 264px;
+  left:0;
+  margin-top: 30px;
+  background-color: #fff;
+  flex-direction: column;
+  padding: 16px 16px 21px;
+  box-sizing: border-box;
+  min-width: 264px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Button styling */
+.sidebar-button {
+  cursor: pointer;
+  border: 0;
+  padding: 10px 14px;
+  background-color: transparent;
+  color: #000; /* Default text color */
+  align-self: stretch;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  box-shadow: 0 2px 2px rgba(0,0,0,0.1); /* Slight shadow */
+  transition: background-color 0.3s, color 0.3s, font-weight 0.3s; /* Smooth transition for background, color, and font weight changes */
+}
+
+/* Hover and selected state styling */
+.sidebar-button:hover, .sidebar-button.selected {
+  background-color: #DD0000; /* Red background on hover and when selected */
+  color: #fff; /* White text on hover and when selected */
+  font-weight: bold; /* Bolder text when selected */
+}
+
+/* Text styling inside buttons */
+.sidebar-text {
+  font-size: 16px;
+  line-height: 26px;
+  font-family: Poppins;
+  color: inherit; /* Inherits color from button for hover and selected effects */
+  text-align: left;
+  display: inline-block;
+  min-width: 125px; /* Ensures text blocks have a minimum width */
+}
+
+/* Responsive behavior */
+@media screen and (max-width: 900px) {
+  .sidebar {
+    flex: 1; /* Full width on smaller screens */
+  }
+}

@@ -1,0 +1,111 @@
+
+
+.navbar {
+  position: absolute;
+  top: 0; /* Ensuring it's at the very top */
+  left: 0%;
+  width: 100%; /* Ensures it spans the full width */
+  z-index: 10; /* Higher z-index to ensure it stays on top */
+}
+
+.matcheslabel {
+  margin: 0 auto; /* Centering the title if needed */
+  font-size: inherit;
+  letter-spacing: -0.96px;
+  line-height: 39px;
+  font-weight: 700;
+  font-family: inherit;
+  text-align: center; /* Align text center */
+}
+
+
+
+
+.matchesbox {
+  height: 100%; /* Full height */
+  width: 500px;
+  border-radius: 15px;
+  background-color: #fff;
+  border: 1px solid #cfd4da;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 32px;
+  color: #000;
+  font-family: Poppins;
+  width: 100%;
+}
+
+.matches-container {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+/* Add some space between elements */
+  width: 100%;
+}
+
+.all-rights-reserved {
+  width: 100%; /* Full width */
+  line-height: 23px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the text */
+}
+
+.all-rights-reserved-wrapper {
+  width: 100%; /* Full width */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+
+
+
+/* Responsive adjustments */
+@media screen and (max-width: 1200px) {
+  .matchesbox {
+    padding: 10px; /* Simplified padding */
+  }
+}
+
+@media screen and (max-width: 1050px) {
+  .matches1 {
+    font-size: 26px; /* Reduced font size */
+    line-height: 31px;
+  }
+
+  .background-parent {
+    padding: 10px; /* Simplified padding */
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .matchesbox {
+    gap: 10px;
+  }
+
+  .background-parent {
+    padding: 5px; /* Reduced padding for smaller screens */
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .matches1 {
+    font-size: 18px; /* Further reduced font size for very small screens */
+    line-height: 22px;
+  }
+
+  .matchesbox {
+    padding: 5px; /* Minimal padding */
+  }
+
+  .background-parent {
+    padding: 2px; /* Minimal padding */
+  }
+}

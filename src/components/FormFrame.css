@@ -1,0 +1,194 @@
+.form-container {
+  display: flex;
+  justify-content: space-between; /* This will put a space between the two main sections */
+  align-items: flex-start; /* Aligns items to the start of the container */
+  padding: 20px;
+  max-width: 100%;
+  margin: auto;
+  background-color: #fff;
+}
+
+.form-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  flex: 1; /* Take up only necessary space */
+}
+
+.image-drop-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  margin-left: 50px; /* Same gap value as above for consistency */
+}
+
+.set1, .set2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row1, .form-row2, .form-row3, .form-row4 {
+  display: flex;
+  justify-content: flex-start; /* Align children to the start (left) */
+  gap: 20px;
+}
+
+/* Apply consistent font size and bold style to all labels */
+label {
+  font-size: 18px;
+  font-weight: bold; /* Make labels bolder */
+  color: #000;
+}
+
+.labeled-input input,
+.phone-input input,
+.select-input,
+.select-input select,
+.select-wrapper select,
+.budget-input,
+.textarea-wrapper textarea {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  font-family: Poppins;
+  background-color: #e5e9ec;
+  height: 74px;
+  border-radius: 12px;
+  padding: 22.6px 32px 23.5px;
+  box-sizing: border-box;
+  font-size: 18px;
+  color: #8595a4;
+  min-width: 250px;
+  cursor: text;
+}
+
+/* Specific targeting for the react-datepicker input */
+.date-input .react-datepicker__input-container input {
+  width: 100% !important;
+  border: 0 !important;
+  outline: 0 !important;
+  font-family: 'Poppins', sans-serif !important;
+  background-color: #e5e9ec !important;
+  height: 74px !important;
+  border-radius: 12px !important;
+  padding: 22.6px 32px 23.5px !important;
+  box-sizing: border-box !important;
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #8595a4 !important;
+  min-width: 250px !important;
+  cursor: text !important;
+}
+
+.form-row25{
+  display: flex;
+  justify-content: center; /* Align children to the start (left) */
+  gap: 20px;
+}
+
+.upload-box {
+  border: 2px dashed #d00;
+  text-align: center;
+  padding: 10px;
+  cursor: pointer;
+  position: relative;
+  margin-top: 20px; /* Added to push the element down */
+}
+
+.upload-icon {
+  font-size: 18px;
+  color: #d00;
+  margin-bottom: 5px;
+}
+
+.photos-preview-container {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.photo-preview {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.gender-selection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gender-selection label {
+  color: black;
+  padding: 0; /* Remove padding if it was previously added */
+  margin-bottom: 5px;
+}
+.gndr-btns{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px
+}
+
+.gender-selection button {
+  font-size: 18px;
+  padding: 8px 12px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  height: 74px;
+  min-width: 125px;
+  border-radius: 12px;
+  background-color: #e5e9ec; /* Match input background */
+  color: #8595a4; /* Match input text color */
+  cursor: pointer;
+}
+
+.gender-selection button.selected {
+  background-color: #DD0000; /* Bright red background for the selected button */
+  color: #fff; /* White text color for better contrast */
+}
+
+.gender-selection button:hover {
+  background-color: #EE0000; /* Slightly lighter red for the hover state */
+}
+
+@media (max-width: 100%) {
+  .form-container {
+    flex-direction: column;
+  }
+
+  .form-inputs,
+  .image-drop-section {
+    width: 100%;
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .form-inputs,
+  .image-drop-section {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    padding: 10px;
+  }
+
+  .form-inputs,
+  .image-drop-section {
+    width: 100%;
+  }
+}

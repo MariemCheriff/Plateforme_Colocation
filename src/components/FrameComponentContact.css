@@ -1,0 +1,608 @@
+.div4,
+.icons5 {
+  position: relative;
+}
+
+.icons5 {
+  height: 24px;
+  width: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-height: 24px;
+}
+
+.div4 {
+  width: 109px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 109px;
+  white-space: nowrap;
+}
+
+.phone {
+  width: 199px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 9px 5px;
+  box-sizing: border-box;
+  gap: 16px;
+}
+
+.icons6 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-height: 24px;
+}
+
+.paulogmailcom {
+  flex: 1;
+  position: relative;
+  white-space: nowrap;
+}
+
+.mail2 {
+  width: 199px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 9px 5px;
+  box-sizing: border-box;
+  gap: 17px;
+}
+
+.location-icon1 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-height: 24px;
+}
+
+.rue-de-xxxx {
+  width: 111px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 111px;
+}
+
+.contact-info,
+.location1 {
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.location1 {
+  width: 199px;
+  flex-direction: row;
+  padding: 9px 5px;
+  box-sizing: border-box;
+  gap: 19px;
+}
+
+.contact-info {
+  align-self: stretch;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.25);
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  flex-direction: column;
+  padding: 13px 11px;
+  gap: 9px;
+}
+
+.social-media-logo2 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  min-height: 24px;
+}
+
+.facebook {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  flex: 1;
+  position: relative;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: Poppins;
+  color: #000;
+  text-align: center;
+  display: inline-block;
+  min-width: 79px;
+}
+
+.social-media-logo-container {
+  width: 120px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 17px;
+}
+
+.bg {
+  background: radial-gradient(50% 50%at 50% 50%,
+      #b13589,
+      #c62f94 79.31%,
+      #8a3ac8);
+}
+
+.bg,
+.bg1,
+.bg2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 6px;
+  width: 100%;
+  height: 100%;
+}
+
+.bg1 {
+  background: radial-gradient(50% 50%at 50% 50%,
+      #e0e8b7,
+      #fb8a2e 44.47%,
+      #e2425c 71.47%,
+      rgba(226, 66, 92, 0));
+}
+
+.bg2 {
+  background-color: #000;
+}
+
+.bg-parent,
+.instagram-icon {
+  position: absolute;
+  top: 1.5px;
+  left: 1.5px;
+  width: 21px;
+  height: 21px;
+}
+
+.instagram-icon {
+  height: 62.5%;
+  width: 62.5%;
+  top: 18.75%;
+  right: 18.75%;
+  bottom: 18.75%;
+  left: 18.75%;
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  z-index: 3;
+}
+
+.social-media-logo3 {
+  height: 24px;
+  width: 24px;
+  position: relative;
+}
+
+.instagram {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  flex: 1;
+  position: relative;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: Poppins;
+  color: #000;
+  text-align: center;
+  display: inline-block;
+  min-width: 85px;
+}
+
+.social-media-logo-parent1 {
+  width: 125px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+.linkedin-svgrepocom-icon {
+  height: 24px;
+  width: 24px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-height: 24px;
+}
+
+.linkedin {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  flex: 1;
+  position: relative;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: Poppins;
+  color: #000;
+  text-align: center;
+  display: inline-block;
+  min-width: 66px;
+}
+
+.linkedin-svgrepocom-parent {
+  width: 108px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 18px;
+}
+
+.socials {
+  align-self: stretch;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.25);
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  overflow: hidden;
+  padding: 22px 16px;
+  gap: 27px;
+}
+
+.contact-info-parent,
+.frame-wrapper7,
+.socials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.contact-info-parent {
+  align-self: stretch;
+  gap: 37px;
+}
+
+.frame-wrapper7 {
+  width: 454px;
+  padding: 31px 0 0;
+  box-sizing: border-box;
+  min-width: 454px;
+  max-width: 100%;
+}
+
+.label32 {
+  position: relative;
+  display: inline-block;
+  min-width: 63px;
+}
+
+.text-field15 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  outline: 0;
+  background-color: transparent;
+  align-self: stretch;
+  height: 56px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-width: 164px;
+}
+
+.label33,
+.text-field15 {
+  position: relative;
+}
+
+.label-parent12 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 9px;
+  min-width: 177px;
+}
+
+.label34 {
+  position: relative;
+  display: inline-block;
+  min-width: 38px;
+}
+
+.text-field16 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  outline: 0;
+  background-color: transparent;
+  align-self: stretch;
+  height: 56px;
+  position: relative;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-width: 164px;
+}
+
+.frame-parent75,
+.label-parent13 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.label-parent13 {
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 177px;
+}
+
+.frame-parent75 {
+  align-self: stretch;
+  flex-direction: row;
+  gap: 27px;
+}
+
+.image-4-icon1 {
+  height: 31.6px;
+  width: 36px;
+  position: relative;
+  object-fit: cover;
+  min-height: 32px;
+}
+
+.icons7 {
+  width: 24px;
+  height: 24px;
+  position: relative;
+  border: 0;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.icons-container {
+  flex-direction: column;
+  padding: 3.8px 8px 0 0;
+}
+
+.frame-parent74,
+.icons-container,
+.text-field-item,
+.text-field17 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.text-field-item {
+  width: 40px;
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+  height: 29.3px;
+  flex-direction: column;
+  padding: 2.3px 0 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+  font-size: 18px;
+  color: #111;
+}
+
+.frame-parent74,
+.text-field17 {
+  align-self: stretch;
+}
+
+.text-field17 {
+  border-radius: 10px;
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  overflow: hidden;
+  flex-direction: row;
+  padding: 14px 24px 10.4px;
+  gap: 8px;
+}
+
+.frame-parent74 {
+  flex-direction: column;
+  gap: 4px;
+}
+
+.span2 {
+  color: #d00;
+}
+
+.label35 {
+  position: relative;
+  display: inline-block;
+  min-width: 56px;
+}
+
+.text-field18 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  outline: 0;
+  background-color: transparent;
+  align-self: stretch;
+  height: 56px;
+  position: relative;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-width: 250px;
+}
+
+.label-parent14 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+}
+
+.label36 {
+  position: relative;
+  display: inline-block;
+  min-width: 72px;
+}
+
+.frame-parent73,
+.label-parent15,
+.text-field19 {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+}
+
+.text-field19 {
+  border: 2px solid rgba(102, 102, 102, 0.35);
+  background-color: transparent;
+  outline: 0;
+  height: 236px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  flex-direction: row;
+  justify-content: flex-end;
+  padding: 16px 24px;
+}
+
+.frame-parent73,
+.label-parent15 {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 7px;
+}
+
+.frame-parent73 {
+  gap: 16px;
+}
+
+.envoyer {
+  width: 95px;
+  position: relative;
+  font-size: 22px;
+  font-weight: 800;
+  font-family: Poppins;
+  color: #fff;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 95px;
+}
+
+.btn3 {
+  flex-direction: row;
+}
+
+.btn3,
+.button13,
+.button14,
+.frame-parent72 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.button14 {
+  cursor: pointer;
+  border: 0;
+  padding: 18px 36.5px 19px;
+  background-color: #d00;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-direction: row;
+}
+
+.button13,
+.frame-parent72 {
+  max-width: 100%;
+}
+
+.button13 {
+  flex: 1;
+  flex-direction: column;
+  gap: 43px;
+  min-width: 372px;
+  text-align: left;
+  color: #666;
+}
+
+.frame-parent72 {
+  align-self: stretch;
+  flex-direction: row;
+  gap: 122px;
+  text-align: center;
+  font-size: 16px;
+  color: #000;
+  font-family: Poppins;
+}
+
+@media screen and (max-width: 1300px) {
+  .frame-wrapper7 {
+    flex: 1;
+  }
+
+  .frame-parent72 {
+    flex-wrap: wrap;
+    gap: 61px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .frame-wrapper7 {
+    min-width: 100%;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .frame-parent75 {
+    flex-wrap: wrap;
+  }
+
+  .button13 {
+    gap: 21px;
+    min-width: 100%;
+  }
+
+  .frame-parent72 {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .contact-info-parent {
+    gap: 18px;
+  }
+
+  .text-field17 {
+    flex-wrap: wrap;
+  }
+
+  .envoyer {
+    font-size: 18px;
+  }
+
+  .frame-parent72 {
+    gap: 15px;
+  }
+}
